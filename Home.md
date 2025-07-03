@@ -30,7 +30,7 @@ It targets microcontroller boards with LCD screens (e.g. ESP32-S3), and aims to 
 
 ---
 
-## 📌 适用人群 | Who Is This For?
+## 适用人群 | Who Is This For?
 
 - Arduino 框架下进行 UI 开发的嵌入式项目人员  
 - 希望快速构建带界面的原型设备或产品  
