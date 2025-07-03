@@ -1,4 +1,4 @@
-# 📖 简介 | Introduction
+# 简介 | Introduction
 
 本项目是一个基于 [TFT_eSPI](https://github.com/Bodmer/TFT_eSPI) 图形库的 Arduino UI 框架，适用于配备 LCD 屏幕的开发板（如 ESP32-S3 等）。  
 它旨在为嵌入式项目提供一个可扩展、结构清晰、触控交互的 UI 构建基础。
@@ -8,24 +8,24 @@ It targets microcontroller boards with LCD screens (e.g. ESP32-S3), and aims to 
 
 ---
 
-## ✅ 主要特性 | Key Features
+## 主要特性 | Key Features
 
-- 🧩 **模块化组件系统**  
+- **模块化组件系统**  
   Modular component system: buttons, pages, charts, and more
 
-- 🌙 **亮度控制与休眠服务**  
+- **亮度控制与休眠服务**  
   Built-in brightness fading and sleep management
 
-- 🕒 **集成 RTC、IMU、电池等传感器服务**  
+- **集成 RTC、IMU、电池等传感器服务**  
   Integrated services for RTC, IMU, battery voltage, etc.
 
-- 💾 **非易失性存储支持**  
+- **非易失性存储支持**  
   Persistent storage using `StorageService` (based on Preferences)
 
-- 🖱️ **支持电容触摸屏和 GPIO 按键输入**  
+- **支持电容触摸屏和 GPIO 按键输入**  
   Supports both touch screen and GPIO buttons
 
-- 🛠️ **使用 PlatformIO 构建与开发**  
+- **使用 PlatformIO 构建与开发**  
   Developed and managed using PlatformIO
 
 ---
