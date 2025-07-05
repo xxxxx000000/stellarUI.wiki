@@ -1,10 +1,10 @@
 # 简介 Introduction
 
 本项目是一个基于 [TFT_eSPI](https://github.com/Bodmer/TFT_eSPI) 图形库的 Arduino UI 框架，适用于配备 LCD 屏幕的开发板（如 ESP32-S3 等）。  
-它旨在为嵌入式项目提供一个可扩展、结构清晰、触控交互的 UI 构建基础。
+它旨在为嵌入式项目提供一个可扩展、结构清晰、触控交互的 UI 构建基础
 
 This project is an Arduino UI framework based on the [TFT_eSPI](https://github.com/Bodmer/TFT_eSPI) graphics library.  
-It targets microcontroller boards with LCD screens (e.g. ESP32-S3), and aims to provide a scalable, modular UI foundation with support for touch input.
+It targets microcontroller boards with LCD screens (e.g. ESP32-S3), and aims to provide a scalable, modular UI foundation with support for touch input
 
 ---
 
