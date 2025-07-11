@@ -28,11 +28,3 @@ It targets microcontroller boards with LCD screens (e.g. ESP32-S3), and aims to 
 - **使用 PlatformIO 构建与开发**  
   Developed and managed using PlatformIO
 
----
-
-### 适用人群 For who?
-
-- Arduino 框架下进行 UI 开发的嵌入式项目人员  
-- 希望快速构建带界面的原型设备或产品  
-- 有 UI 交互需求的 DIY 爱好者或开发者
-
